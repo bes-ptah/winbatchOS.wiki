@@ -1,6 +1,30 @@
 # All Releases and Builds
 
-This is the current plan of the next releases. This may change over time by the amount of bugs and the need to fix them.
+### Releases
+
+**There is no 16.1 or 16.2 release. Instead, 16.0.1 will have bug fixes on build 1600, without any new features.**
+
+**The 17.0 release cycle begins now.**
+
+**Releases under 15.0 (not released to the public) is unsupported.**
+
+Release |Release Date| EOR (End of Release) |Build
+--------|------------|----------------------|------
+15.0    | 01/31/2021 | Febuary  20,  2021   | 1500
+15.1    | 02/16/2021 | March    20,  2021   | 1510
+15.2    | 02/30/2021 | April    30,  2021   | 1518
+15.4    | 04/26/2021 | July     20,  2021   | 1526
+15.5    | 06/03/2021 | August   30,  2021   | 1572
+16.0    | 06/08/2021 | December 20,  2021   | 1600
+16.0.1  | TBA*       | October  30,  2021   | 1600.1
+17.0    | 12/13/2021 | April    13,  2022   | 1700
+
+TBA | To Be Announced
+
+***
+
+
+### Builds
 
 Note: After 16.0 is released, we will release builds differently.
 

@@ -2,7 +2,7 @@
 
 ### Releases
 
-**There is no 16.1 or 16.2 release. Instead, 16.0.1 will have bug fixes on build 1600, without any new features.**
+**There will be no release named "16.1 or 16.2."  Instead, 16.0.1 will have bug fixes on build 1600, without any new features.**
 
 **The 17.0 release cycle begins now.**
 

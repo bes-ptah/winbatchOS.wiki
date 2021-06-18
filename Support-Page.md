@@ -88,6 +88,9 @@ Build 1614 -
 TBA - To be announced!
 
 
+
+
+
 # NI Interface Support
 
 NI 4.5 and under - unsupported.
@@ -96,13 +99,13 @@ NI 5 didn't exist. skipped. (12.0 Milestone 4 - never existed)
 
 NI 6 - **UNSUPPORTED: BUILDS 1500 - 1530** - Long-Term Release - Until June 1 2021
 
-NI 7 - minor version - July 1 2021
+NI 7 - **UNSUPPORTED: BUILDS 1530 - 1560** - minor version - July 1 2021
 
-NI 8 - prerelease of 9 - ~~June~~July 2021
+NI 8 - **Supported:   BUILDS 1562 - 1570** - prerelease of 9 - ~~June~~July 2021
 
-NI 9 - Long-Term Release - August 2021
+NI 9 - **Supported:BUILDS 1572 - Present** -Long-Term Release - August 2021
 
-NI 10 - minor version - October 2021 - 16.1 Patch Update
+NI 10 - minor + "testing features" version - October 2021
 
 NI 10.1 - first version of WinBatchX was released one year ago: **WinBatchX 10.0 was released october 2021, with NI 1.1.**
 

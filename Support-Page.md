@@ -1,4 +1,4 @@
-# ALL RELEASES & BUILDS
+# All Releases and Builds
 
 This is the current plan of the next releases. This may change over time by the amount of bugs and the need to fix them.
 
@@ -30,27 +30,27 @@ Build 1548 - unsupported -  Security Update + SECURITY.EXE
 
 Build 1550 - unsupported -  Bug fixes
 
-Build 1552 - More Security Patches
+Build 1552 - unsupported -  More Security Patches
 
-Build 1554 - Bug Fixes
+Build 1554 - unsupported -  Bug Fixes
 
-Build 1556 - Rounded Corners Update
+Build 1556 - unsupported -  Rounded Corners Update
 
-Build 1558 - ~~Borderless Windowed Mode Update~~ 
+Build 1558 - unsupported -  ~~Borderless Windowed Mode Update~~ 
 
-Build 1560 - Search Bar Update
+Build 1560 - unsupported -  Search Bar Update
 
-Build 1562 - File explorer update
+Build 1562 - unsupported -  File explorer update
 
-Build 1564 - Bug Fixes
+Build 1564 - unsupported -  Bug Fixes
 
-Build 1566 - Bug Fixes
+Build 1566 - unsupported -  Bug Fixes
 
-Build 1568 - ~~NI 8.1 Release~~ Search Bar Update
+Build 1568 - unsupported -  ~~NI 8.1 Release~~ Search Bar Update
 
-Build 1570 - ~~Rounded Corners Update on all buttons~~ Bug Fixes
+Build 1570 - unsupported -  ~~Rounded Corners Update on all buttons~~ Bug Fixes
 
-Build ~~1580~~1572 - 15.5 Update (May) **LAST RELEASE of 15.0, ending the 15.2 version support **
+Build ~~1580~~1572 - unsupported -   15.5 Update (May) **LAST RELEASE of 15.0, ending the 15.2 version support **
 
 Build 1574-78 - NI 9 release: fixes-only + NIDTKERNEL.EXE fixes
 

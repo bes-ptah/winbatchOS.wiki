@@ -14,9 +14,9 @@ Release |Release Date| EOR (End of Release) |Build
 15.1    | 02/16/2021 | March    20,  2021   | 1510
 15.2    | 02/30/2021 | April    30,  2021   | 1518
 15.4    | 04/26/2021 | July     20,  2021   | 1526
-15.5    | 06/03/2021 | August   30,  2021   | 1572
+15.5    | 06/03/2021 | August   30,  2021   | 1572 (major build number jump)
 16.0    | 06/08/2021 | December 20,  2021   | 1600
-16.0.1  | TBA*       | October  30,  2021   | 1600.1
+16.1  | TBA*       | October  30,  2021   | 1600.1
 17.0    | 12/13/2021 | April    13,  2022   | 1700
 
 TBA | To Be Announced
@@ -92,22 +92,29 @@ Build 1605 - Bug Fixes
 
 Build 1606 - Bug Fixes
 
-Build 1607 -
+Build 1607 - Bug Fixes
 
-Build 1608 -
+Build 1608 - Fixes
 
-Build 1609 -
+Build 1609 - NI 11 Desktop!
 
-Build 1610 -
+Build 1610 - Windows 11 Icons arrive!
 
-Build 1611 -
+Build 1611 - New Background: Windows 11's background. You can change it in system/insertbmp/background.bmp. Config is in system/config.bat for Z axis.
 
-Build 1612 -
+Build 1612 - Smaller Start Menu! NI 10.1
 
-Build 1613 -
+Build 1613 - NI 10.1 edits on the desktop: including search and widget icons!
 
-Build 1614 -
+Build 1614 - Minor and Major Improvments on NI 10.1
 
+Build 1615 - Search Bar 
+
+Build 1616 - WinBatchX Widgets (Dashboard)
+
+Build 1617 - Action Center Update (as Windows Insider Program announces the first Windows 11 insider build)
+
+Build 1618 - TBA.
 
 TBA - To be announced!
 
@@ -127,15 +134,15 @@ NI 7 - **UNSUPPORTED: BUILDS 1530 - 1560** - minor version - July 1 2021
 
 NI 8 - **Supported:   BUILDS 1562 - 1570** - prerelease of 9 - ~~June~~July 2021
 
-NI 9 - **Supported:BUILDS 1572 - Present** -Long-Term Release - August 2021
+NI 9 - **Supported:BUILDS 1572 - 1605** -Long-Term Release - August 2021
 
-NI 10 - minor + "testing features" version - October 2021
+NI 10 - ** Supported: Builds 1605 - 1610 ** - minor + "testing features" version - October 2021 *Celebrating NI 1.1, there were only 5 builds representing the 5 builds of WinBatch 10.0*
 
-NI 10.1 - first version of WinBatchX was released one year ago: **WinBatchX 10.0 was released october 2021, with NI 1.1.**
+NI 10.1 - ** Supported: Builds 1611 - 1630~** ~~first version of WinBatchX was released one year ago: WinBatchX 10.0 was released october 2021, with NI 1.1.~~ More minor improvments
 
 NI 11 - minor version - NI 12 prerelease
 
-- Expect lots of new features to come into the desktop!
+- Expect lots of new features to come into the desktop! *It's already in NI 10's desktop
 
 NI 12 - Long-Term Release - December 2021/January/Febuary/March 2022
 

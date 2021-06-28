@@ -96,9 +96,9 @@ Build 1607 - Bug Fixes
 
 Build 1608 - Fixes
 
-Build 1609 - NI 11 Desktop!
+Build 1609 - NI 10 Desktop!
 
-Build 1610 - Windows 11 Icons arrive!
+Build 1610 - Windows 11 Icons arrive! *NI 11 will be released when the 3rd Windows 11 Insider Build is released*
 
 Build 1611 - New Background: Windows 11's background. You can change it in system/insertbmp/background.bmp. Config is in system/config.bat for Z axis.
 

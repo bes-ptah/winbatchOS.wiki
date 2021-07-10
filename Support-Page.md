@@ -114,7 +114,11 @@ Build 1616 - WinBatchX Widgets (Dashboard)
 
 Build 1617 - Action Center Update (as Windows Insider Program announces the first Windows 11 insider build)
 
-Build 1618 - TBA.
+Build 1618 - ER 1 of WinBatchX 17.0
+
+Build 1619 - ER 1.1 of WinBatchX 17.0
+
+Build 1620 - ER 1.2 of WinBatchX 17.0
 
 TBA - To be announced!
 

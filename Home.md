@@ -15,6 +15,12 @@ How to use WinBatchX 14.0|
 # Infomation about WinBatchX
 ###### Note: This section is a little unorganized right now. Check back later.
 
+**17.0 Early Release**
+
+###### July 9th 2021
+
+We have started releasing 17.0 "early builds" with new rounded corners and features similar to Windows 11. This release will also introduce new features and apps, including NIFS, a batch file system. Build 1618 starts the 17.0 ER builds.
+
 **16.0 Release**
 
 ###### June 8 2021

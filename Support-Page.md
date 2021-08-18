@@ -116,9 +116,31 @@ Build 1617 - Action Center Update (as Windows Insider Program announces the firs
 
 Build 1618 - ER 1 of WinBatchX 17.0
 
-Build 1619 - ER 1.1 of WinBatchX 17.0
+Build 1619 - ER 1 of WinBatchX 17.0
 
-Build 1620 - ER 1.2 of WinBatchX 17.0
+Build 1620 - ER 1 of WinBatchX 17.0
+
+Build 1621 - ER 1 of WinBatchX 17.0
+
+Build 1622 - ER 1 of WinBatchX 17.0
+
+Build 1623 - ER 1 of WinBatchX 17.0
+
+Build 1624 - ER 1 of WinBatchX 17.0
+
+Build 1625 - ER 1 of WinBatchX 17.0
+
+Build 1626 - ER 2 of WinBatchX 17.0
+
+Build 1627 - ER 2 of WinBatchX 17.0
+
+Build 1628 - Pre-Release of WinBatchX 17.0
+
+Build 1629 - Pre-Release of WinBatchX 17.0
+
+Build 1630 - Pre-Release of WinBatchX 17.0
+
+Build 1631 - First Beta Release of WinBatchX 17.0
 
 TBA - To be announced!
 

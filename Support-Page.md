@@ -17,7 +17,7 @@ Release |Release Date| EOR (End of Release) |Build
 15.5    | 06/03/2021 | August   30,  2021   | 1572 (major build number jump)
 16.0    | 06/08/2021 | December 20,  2021   | 1600
 16.1  | TBA*       | October  30,  2021   | 1600.1
-17.0    | 12/13/2021 | April    13,  2022   | 1700
+17.0    | 12/13/2021 | April    13,  2022   | 2000
 
 TBA | To Be Announced
 

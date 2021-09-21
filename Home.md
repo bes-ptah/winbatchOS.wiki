@@ -1,19 +1,13 @@
-Welcome to the WinBatchX-Operating-System wiki! This wiki will show you how WinBatchX works. It's similar to Windows's design, but it's written in batch script. Versions 10.4 and above can be clickable from some batch plugins by TheBATeam.  
-
-Table of Contents|
--|
-16.0 Release Notes|
-How to use WinBatchX 16.0|
-15.0 Release Notes|
-How to use WinBatchX 15.x |
-14.0 Release Notes|
-How to use WinBatchX 14.0|
+Welcome to the WinBatchX Operating System wiki! This wiki currently has the latest news on how WinBatchX works. It's similar to Windows's design, but it's written in batch script. Versions 10.4 and above can be clickable from some batch plugins by TheBATeam.  
 
 
+Latest News:
+***
+**17.0 Backlog**
+###### September 21th 2021
+We have a number of issues to fix on the operating system and most of the new features come with bugs. Build 1630 will come out soon as we are almost done with it.
 
-
-# Infomation about WinBatchX
-###### Note: This section is a little unorganized right now. Check back later.
+***
 
 **17.0 Early Release**
 

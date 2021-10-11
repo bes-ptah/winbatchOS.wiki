@@ -3,6 +3,10 @@ Welcome to the WinBatchX Operating System wiki! This wiki currently has the late
 
 Latest News:
 ***
+** 1630 released **
+###### October 11 2021
+We are not able to release a full release build of 1630, so we reverted back the 1630.1 (mainly from 1629). Issues with features were in 1630.4 and up.
+
 **17.0 Bug Issues causing the stop of build 1630's release**
 ###### September 21th 2021
 We have a number of issues to fix on the operating system and most of the new features come with bugs. Build 1630 will come out soon as we are almost done with it.

@@ -2,7 +2,7 @@
 
 ### Releases
 
-** 16.1 will have bug fixes on build 1600, without any new features in the coming weeks.**
+**16.1 will have bug fixes on build 1600, without any new features in the coming weeks.**
 
 **The 17.0 release cycle begins now.**
 

@@ -2,7 +2,7 @@
 
 ### Releases
 
-**There will be no release named "16.1 or 16.2."  Instead, 16.0.1 will have bug fixes on build 1600, without any new features.**
+** 16.1 will have bug fixes on build 1600, without any new features in the coming weeks.**
 
 **The 17.0 release cycle begins now.**
 
@@ -17,7 +17,7 @@ Release |Release Date| EOR (End of Release) |Build
 15.5    | 06/03/2021 | August   30,  2021   | 1572 (major build number jump)
 16.0    | 06/08/2021 | December 20,  2021   | 1600
 16.1  | TBA*       | October  30,  2021   | 1600.1
-17.0    | 12/13/2021 | April    13,  2022   | 2000
+17.0    | 12/2021 | April    13,  2022   | 1900
 
 TBA | To Be Announced
 
@@ -25,10 +25,6 @@ TBA | To Be Announced
 
 
 ### Builds
-
-Note: After 16.0 is released, we will release builds differently.
-
-You might see a lot of unsupported releases. The update manager is now moving here, instead of "winbatchx-repository" to fetch updates.
 
 Build 1528 - unsupported - EDGE.EXE v12.3 + SETTINGS.EXE v1.0 Bug Fixes + PHOTOS.EXE launch
 
@@ -141,6 +137,8 @@ Build 1629 - Pre-Release of WinBatchX 17.0
 Build 1630 - Pre-Release of WinBatchX 17.0
 
 Build 1631 - First Beta Release of WinBatchX 17.0
+
+Build 1632 - TBA
 
 TBA - To be announced!
 

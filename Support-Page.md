@@ -15,7 +15,7 @@ Release |Release Date| EOR (End of Release) |Build
 15.2    | 02/30/2021 | April    30,  2021   | 1518
 15.4    | 04/26/2021 | July     20,  2021   | 1526
 15.5    | 06/03/2021 | August   30,  2021   | 1572 (major build number jump)
-16.0    | 06/08/2021 | December 20,  2021   | 1600
+16.0    | 06/08/2021 | ~~December 20,  2021~~ Now Febuary 20, 2021   | 1600
 16.1  | TBA*       | October  30,  2021   | 1600.1
 17.0    | 12/2021 | April    13,  2022   | 1900
 
@@ -140,6 +140,7 @@ Build 1631 - First Beta Release of WinBatchX 17.0
 
 Build 1632 - TBA
 
+-- Stop here. No longer recording build numbers.--
 TBA - To be announced!
 
 

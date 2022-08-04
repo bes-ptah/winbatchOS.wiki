@@ -15,7 +15,7 @@ Release |Release Date| EOR (End of Release) |Build
 15.2    | 02/30/2021 | April    30,  2021   | 1518
 15.1    | 02/16/2021 | March    20,  2021   | 1510
 15.0    | 01/31/2021 | Febuary  20,  2021   | 1500
-14.1    | 12/2022    | Release coming!            | None
+14.1    | 12/2022    | Release coming!      | None
 
 **Releases under 15.0 are unsupported.**
 
@@ -23,11 +23,12 @@ TBA | To Be Announced
 ***
 
 ### Alpha Channel Builds
-**This represents my ideas on adding the next features for WinBatchX and may not represent ANY windows version (Maybe a future one)**
- 
+**Alpha: This represents my ideas on adding the next features for WinBatchX and may not represent ANY windows version (Maybe a future one)**
+**Beta: Channel support for kernel**
+
 Alpha   | Beta       | Release
 --------|------------|---------
-.       | 1700       | 
+.       | .          | 1700(17.0)
 .       | 1650       | 
 .       | 1649       | 
 .       | 1648       | 

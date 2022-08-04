@@ -27,24 +27,73 @@ TBA | To Be Announced
  
 Alpha   | Beta       | Release
 --------|------------|---------
-.       | 1602       | 
-.       | 1602       | 
-.       | 1602       | 
-.       | 1602       | 
-.       | 1602       | 
+.       | 1700       | 
+.       | 1650       | 
+.       | 1649       | 
+.       | 1648       | 
+.       | 1647       | 
+.       | 1646       | 
+.       | 1645       | 
+.       | 1644       | 
+.       | 1643       | 
+.       | 1642       | 
+.       | 1641       | 
+.       | 1640       | 
+.       | 1639       | 
+.       | 1638       | 
+.       | .          | 1637(16.2) 
+.       | 1636       | 
+.       | 1635       | 
+.       | 1634       | 
+.       | 1633       | 
+.       | 1632       | 
+.       | 1631       | 
+.       | 1630       | 
+.       | 1629       | 
+.       | 1628       | 
+.       | 1627       | 
+.       | 1626       | 
+.       | 1625       | 
+.       | 1624       | 
+.       | 1623       | 
+.       | 1622       | 
+.       | 1621       | 
+.       | 1620       | 
+.       | 1619       | 
+.       | 1618       | 
+.       | 1617       | 
+.       | 1616       | 
+.       | 1615       | 
+.       | 1614       | 
+.       | 1613       | 
+.       | 1612       | 
+.       | 1611       | 
+.       | 1610       | 
+.       | 1609       | 
+.       | 1608       | 
+.       | 1607       | 
+.       | 1606       | 
+.       | 1605       | 
+.       | 1604       | 
+.       | 1603       | 
 .       | 1602       | 
 .       | 1601       | 
 .       |.           | 16.0
+
+
 ***
+
 ### Possible (codename)Quantum Kernel Support
 ###### This next-generation kernel is very fast and is designed to load things extremely fast.
 ###### A new GUI is used to make it highly customizable and compitatible with other apps.
+
+
 ###### This kernel is in expermential 18.0 and alpha builds.
-Kernel  |Builds      |Status - Supported until..Kernel  |Builds      |Status - Supported until..
+###### I am not using minor versions or patches with these kernel releases.
+Kernel  |Builds      |Status
 --------|------------|----------------------
-1.0     | 1660       | Supported to 01/2024
---------|------------|----------------------
-1.0     | 1660       | Supported to 01/2024
+1       | 1660       | Supported to 01/2024
+2       | 1660       | Supported to 01/2024
 
 
 ***

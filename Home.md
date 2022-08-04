@@ -3,9 +3,24 @@ Welcome to the WinBatchX Operating System wiki! This wiki currently has the late
 
 Latest News:
 ***
-** 1630 released **
+**17.0 will not have lots of features expected**
+*To be revisied*
+###### August 4 2022
+It's been a while since I've released 16.1 (a long time). I've tested many features for 17.0 and hoped to get them out in time, but WinBatchX 17.0 will not have most expected features(windowed apps, action center, Microsoft Edge, and a kernel file system). These features are now moved the the 18.0 release, which is coming in November 2022.
+
+To understand why I'm not including these features, it's about the kernel I've built for WinBatchX back then. Today, the NI kernel is slightly slow and bugged, but just stable enough for 16.0. I've noticed that when I did bug checks back in the 16.0 beta builds, so I was going to reset and switch kernels for 17.0. It was called the WBXCore kernel and hasn't worked well. About 8 months ago, I expermented serveral dozen 1750-70 builds earlier to try changing the NI kernel to work like it used to. When that didn't work, I had to push WinBatchX 17.0 to ship with the NI kernel (11.0). It will be **the last version to do so. (With minor releases 17.1 and 17.2)** 18.0 builds will have a new kernel (I may name it the Quantum kernel?, no official name), and 17.0 will be released after 1650 to try to start on 18.0 pre-release builds. 
+
+I've also created a new branch (channel), named the 'alpha' branch. This branch has the ideas of (what is currently known as the quantum kernel) 18.0 and possible Windows 11 features. (Alpha is like my sandbox for work) These builds somewhat show how I may add personal changes to WinBatchX while keeping the way Windows looks like. Expect new features that were delayed for 18.0 here first.
+
+**Important:**
+17.0 is expected to release as build 1650(b1700 really) in just a few days from today. 16.2, the next and last version of WinBatchX 16 is also releasing the same time with 17.0. It's also a suprise that I am also releasing **15.6** in a few days. I will be using the remainer of the builds in the 1500's (1580-1598) and follow 'skip odd builds' for 15.6.
+
+***
+**1630 released**
 ###### October 11 2021
 We are not able to release a full release build of 1630, so we reverted back the 1630.1 (mainly from 1629). Issues with features were in 1630.4 and up.
+
+***
 
 **17.0 Bug Issues causing the stop of build 1630's release**
 ###### September 21th 2021
@@ -18,6 +33,8 @@ We have a number of issues to fix on the operating system and most of the new fe
 ###### July 9th 2021
 
 We have started releasing 17.0 "early builds" with new rounded corners and features similar to Windows 11. This release will also introduce new features and apps, including NIFS, a batch file system. Build 1618 starts the 17.0 ER builds.
+
+***
 
 **16.0 Release**
 

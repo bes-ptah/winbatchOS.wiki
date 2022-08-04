@@ -22,20 +22,36 @@ Release |Release Date| EOR (End of Release) |Build
 TBA | To Be Announced
 ***
 
-
-### Beta Channel Support
-# Possible (codename)Quantum Kernel Support
+### Alpha Channel Builds
+**This represents my ideas on adding the next features for WinBatchX and may not represent ANY windows version (Maybe a future one)**
+ 
+Alpha   | Beta       | Release
+--------|------------|---------
+.       | 1602       | 
+.       | 1602       | 
+.       | 1602       | 
+.       | 1602       | 
+.       | 1602       | 
+.       | 1602       | 
+.       | 1601       | 
+.       |.           | 16.0
+***
+### Possible (codename)Quantum Kernel Support
 ###### This next-generation kernel is very fast and is designed to load things extremely fast.
 ###### A new GUI is used to make it highly customizable and compitatible with other apps.
 ###### This kernel is in expermential 18.0 and alpha builds.
-Kernel  |Builds      |Status - Supported until..
+Kernel  |Builds      |Status - Supported until..Kernel  |Builds      |Status - Supported until..
+--------|------------|----------------------
+1.0     | 1660       | Supported to 01/2024
 --------|------------|----------------------
 1.0     | 1660       | Supported to 01/2024
 
 
+***
+### NI Kernel (WinBatchX 17.0 and below) Support
+**The NI kernel was the basic fundentials for WinBatchX 10-17. It made the 'GUI' for WinBatchX work and the display on the console.**
 
-# NI Kernel (WinBatchX 17.0 and below) Support
-### The NI kernel was the basic fundentials for WinBatchX 10-17. It made the 'GUI' for WinBatchX work and the display on the console.
+*I still use the NI kernel for desktop builds, but the kernel is getting too old.*
 
 Kernel  |Builds      |Status - Supported until..|Term-Release
 --------|------------|----------------------|------
@@ -50,6 +66,7 @@ Kernel  |Builds      |Status - Supported until..|Term-Release
 6       | 1530-1560 | Unsupported 07/01/21  | Major
 5       | 0         | Nonexistent           | None
 4.5     | 1500-1530 | Unsupported 06/01/21  | Major: Long-Term
+
 **NI Kernel 12 will not exist as WinBatchX 18.0 will switch to the (known as)Quantum Kernel**
 
 

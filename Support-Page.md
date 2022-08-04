@@ -1,18 +1,13 @@
-# All Releases and Builds
-
-### Releases
-
-**16.1 will have bug fixes on build 1600, without any new features in the coming weeks.**
-
-**The 17.0 release cycle begins now.**
-
-**Releases under 15.0 (not released to the public) is unsupported.**
+### Release Support
 
 Release |Release Date| EOR (End of Release) |Build
 --------|------------|----------------------|------
+18.0    | 01/2023    | April    13,  2022   | 2000
+17.2    | 08/2022    | April    13,  2022   | 1820
+17.1    | 08/2022    | April    13,  2022   | 1760
 17.0    | 08/2022    | April    13,  2022   | 1700
-16.2    | 08/2022    | January  21, 2023   | 1637
-15.6    | 08/2022    | November 10, 2022   | 1582
+16.2    | 08/2022    | January  21,  2023   | 1637
+15.6    | 08/2022    | November 10,  2022   | 1582
 16.1    | 08/2021    | October  30,  2022   | 1600.1
 16.0    | 06/08/2021 | Febuary  20,  2021   | 1600
 15.5    | 06/03/2021 | August   30,  2021   | 1572
@@ -20,19 +15,19 @@ Release |Release Date| EOR (End of Release) |Build
 15.2    | 02/30/2021 | April    30,  2021   | 1518
 15.1    | 02/16/2021 | March    20,  2021   | 1510
 15.0    | 01/31/2021 | Febuary  20,  2021   | 1500
-TBA | To Be Announced
+14.1    | 12/2022    | Release coming!            | None
 
+**Releases under 15.0 are unsupported.**
+
+TBA | To Be Announced
 ***
 
 
-### Builds
-
-
-
-# Possible Quantum Kernel (18.0 and Alpha Builds) Support
+### Beta Channel Support
+# Possible (codename)Quantum Kernel Support
 ###### This next-generation kernel is very fast and is designed to load things extremely fast.
 ###### A new GUI is used to make it highly customizable and compitatible with other apps.
-
+###### This kernel is in expermential 18.0 and alpha builds.
 Kernel  |Builds      |Status - Supported until..
 --------|------------|----------------------
 1.0     | 1660       | Supported to 01/2024

@@ -1,5 +1,4 @@
-Welcome to the WinBatchX Operating System wiki! This wiki currently has the latest news on how WinBatchX works. It's similar to Windows's design, but it's written in batch script. Versions 10.4 and above can be clickable from some batch plugins by TheBATeam.  
-
+Welcome to the WinBatchX Operating System wiki! This wiki currently has the latest news on WinBatchX. WinBatchX is designed to look like the latest possible Windows Version from Microsoft in **batch script.** Simpily run WinBatchX.bat after getting a release/or build and it loads (techinally) a windows-like computer!
 
 Latest News:
 ***

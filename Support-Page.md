@@ -3,8 +3,8 @@
 Release |Release Date| EOR (End of Release) |Build
 --------|------------|----------------------|------
 18.0    | 01/2023    | April    13,  2022   | 2000
-17.2    | 08/2022    | April    13,  2022   | 1820
-17.01   | 08/2022    | April    13,  2022   | 1760
+17.02   | 08/2022    | April    13,  2022   | 1659
+17.01   | 08/2022    | April    13,  2022   | 1650
 17.0    | 08/2022    | April    13,  2022   | 1640
 16.2    | 08/2022    | January  21,  2023   | 1637
 15.6    | 08/2022    | November 10,  2022   | 1582
@@ -22,14 +22,14 @@ Release |Release Date| EOR (End of Release) |Build
 TBA | To Be Announced
 ***
 
-### Alpha Channel Builds
+### Branch Release Previewing Builds
 **Alpha: This represents my ideas on adding the next features for WinBatchX and may not represent ANY windows version (Maybe a future one)**
 **Beta: Current WinBatchX 17.1 development**
 **General Release: WinBatchX 16.2/17.0**
 
 Alpha   | Beta       | Release
 --------|------------|---------
-.       | .       | 
+1660    | .          | 
 
 ### Releases up to WinBatchX 17.01's release
 

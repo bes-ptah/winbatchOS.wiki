@@ -15,7 +15,7 @@ Release |Release Date| EOR (End of Release) |Build
 15.2    | 02/30/2021 | April    30,  2021   | 1518
 15.1    | 02/16/2021 | March    20,  2021   | 1510
 15.0    | 01/31/2021 | Febuary  20,  2021   | 1500
-14.1    | 12/2022    | Release coming!      | None
+14.1    | 12/2022    | Release coming!      | 1402?
 
 **Releases under 15.0 are unsupported.**
 
@@ -25,7 +25,16 @@ TBA | To Be Announced
 ### Alpha Channel Builds
 **Alpha: This represents my ideas on adding the next features for WinBatchX and may not represent ANY windows version (Maybe a future one)**
 **Beta: Current WinBatchX 17.1 development**
+**General Release: WinBatchX 16.2/17.0**
 
+Alpha   | Beta       | Release
+--------|------------|---------
+.       | .       | 
+
+### Releases up to WinBatchX 17.01's release
+
+Alpha   | Beta       | Release
+--------|------------|---------
 .       | 1650       | 
 .       | 1649       | 
 .       | 1648       | 
@@ -38,14 +47,14 @@ TBA | To Be Announced
 .       | 1641       | 
 
 
-### Releases up to WinBatchX 17's release
+### Releases up to WinBatchX 17.0's release
 
 Alpha   | Beta       | Release
 --------|------------|---------
 .       | .          | 1640(17.0)
 .       | 1639       | 
 .       | 1638       | 
-.       | .          | 1637(16.2) 
+.       | .          | 1637(16.2 unreleased) 
 .       | 1636       | 
 .       | 1635       | 
 .       | 1634       | 

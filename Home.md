@@ -2,8 +2,16 @@ Welcome to the WinBatchX Operating System wiki! This wiki currently has the late
 
 Latest News:
 ***
+**WinBatchX 17 Released!**
+
+###### August 10 2022
+Yesterday, I released WinBatchX 17, which has lots of features (and lots of non-apps in it) that come in the Windows 11 update. This release doesn't include 2/3 of my featured ideas, like Windowed Mode and batch apps. Those features are going into 18.0's release as I restart the build process for development.
+The beta branch (now mostly inactive) will have WinBatchX 17.01 development, which will experment with some incomplete features and full app development.
+The alpha branch (now active) can have unstable developer builds with new features and kernel.
+Check the main page for more details!
+***
 **17.0 will not have lots of features expected**
-*To be revisied*
+
 ###### August 4 2022
 It's been a while since I've released 16.1 (a long time). I've tested many features for 17.0 and hoped to get them out in time, but WinBatchX 17.0 will not have most expected features(windowed apps, action center, Microsoft Edge, and a kernel file system). These features are now moved the the 18.0 release, which is coming in November 2022.
 
@@ -12,7 +20,7 @@ To understand why I'm not including these features, it's about the kernel I've b
 I've also created a new branch (channel), named the 'alpha' branch. This branch has the ideas of (what is currently known as the quantum kernel) 18.0 and possible Windows 11 features. (Alpha is like my sandbox for work) These builds somewhat show how I may add personal changes to WinBatchX while keeping the way Windows looks like. Expect new features that were delayed for 18.0 here first.
 
 **Important:**
-17.0 is expected to release as build 1650(b1700 really) in just a few days from today. 16.2, the next and last version of WinBatchX 16 is also releasing the same time with 17.0. It's also a suprise that I am also releasing **15.6** in a few days. I will be using the remainer of the builds in the 1500's (1580-1598) and follow 'skip odd builds' for 15.6.
+17.0 is expected to release as build 1640(EDIT: It's 1640!) in just a few days from today. 16.2, the next and last version of WinBatchX 16 is also releasing the same time with 17.0. It's also a suprise that I am also releasing **15.6** in a few days. I will be using the remainer of the builds in the 1500's (1580-1598) and follow 'skip odd builds' for 15.6.
 
 ***
 **1630 released**

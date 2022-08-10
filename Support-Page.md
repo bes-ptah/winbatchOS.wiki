@@ -4,7 +4,7 @@ Release |Release Date| EOR (End of Release) |Build
 --------|------------|----------------------|------
 18.0    | 01/2023    | April    13,  2022   | 2000
 17.2    | 08/2022    | April    13,  2022   | 1820
-17.1    | 08/2022    | April    13,  2022   | 1760
+17.01   | 08/2022    | April    13,  2022   | 1760
 17.0    | 08/2022    | April    13,  2022   | 1640
 16.2    | 08/2022    | January  21,  2023   | 1637
 15.6    | 08/2022    | November 10,  2022   | 1582
@@ -24,11 +24,8 @@ TBA | To Be Announced
 
 ### Alpha Channel Builds
 **Alpha: This represents my ideas on adding the next features for WinBatchX and may not represent ANY windows version (Maybe a future one)**
-**Beta: Channel support for kernel**
+**Beta: Current WinBatchX 17.1 development**
 
-Alpha   | Beta       | Release
---------|------------|---------
-.       | .          | 1700(17.0)
 .       | 1650       | 
 .       | 1649       | 
 .       | 1648       | 
@@ -39,7 +36,13 @@ Alpha   | Beta       | Release
 .       | 1643       | 
 .       | 1642       | 
 .       | 1641       | 
-.       | 1640       | 
+
+
+### Releases up to WinBatchX 17's release
+
+Alpha   | Beta       | Release
+--------|------------|---------
+.       | .          | 1640(17.0)
 .       | 1639       | 
 .       | 1638       | 
 .       | .          | 1637(16.2) 
@@ -79,7 +82,7 @@ Alpha   | Beta       | Release
 .       | 1603       | 
 .       | 1602       | 
 .       | 1601       | 
-.       |.           | 16.0
+.       |.           | 16.0(16.0)
 
 
 ***
@@ -93,6 +96,7 @@ Alpha   | Beta       | Release
 ###### I am not using minor versions or patches with these kernel releases.
 Kernel  |Builds      |Status
 --------|------------|----------------------
+0.5     | 1660-1680  | Supported to 12/2022
 1       | 1660       | Supported to 01/2024
 2       | 1660       | Supported to 01/2024
 
@@ -103,8 +107,8 @@ Kernel  |Builds      |Status
 
 *I still use the NI kernel for desktop builds, but the kernel is getting too old.*
 
-Kernel  |Builds      |Status - Supported until..|Term-Release
---------|------------|----------------------|------
+Kernel  |Builds     |Status - Supported until..|Term-Release
+--------|-----------|--------------------------|------
 11.0    | 1635-1650 | Supported to 06/2023  | Major: Long-Term
 10.9    | 1630-1634 | Unsupported 07/2022   | Minor
 10.1    | 1611-1630 | Unsupported 11/2021   | Anniversary Update

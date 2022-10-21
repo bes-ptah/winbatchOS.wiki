@@ -2,7 +2,11 @@
 
 Release |Release Date| EOR (End of Release) |Build
 --------|------------|----------------------|------
-18.0    | 01/2023    | April    13,  2022   | 2000
+22      | 05/2023    | TBA   | 2000
+21      | 02/2023    | TBA   | 2000
+20      | 02/2023    | TBA   | 2000
+19      | 01/2023    | Jan 1st, 2024  | 2000
+18.0    | 11/2022    | August   31,  2023   | 1800
 17.02   | 08/2022    | April    13,  2022   | 1659
 17.01   | 08/2022    | April    13,  2022   | 1650
 17.0    | 08/2022    | April    13,  2022   | 1640
@@ -29,6 +33,11 @@ TBA | To Be Announced
 
 Alpha   | Beta       | Release
 --------|------------|---------
+1665    | .          | 
+1664    | .          | 
+1663    | .          | 
+1662    | .          | 
+1661    | .          | 
 1660    | .          | 
 
 ### Releases up to WinBatchX 17.01's release
@@ -105,32 +114,28 @@ Alpha   | Beta       | Release
 ###### I am not using minor versions or patches with these kernel releases.
 Kernel  |Builds      |Status
 --------|------------|----------------------
-0.5     | 1660-1680  | Supported to 12/2022
-1       | 1660       | Supported to 01/2024
-2       | 1660       | Supported to 01/2024
+0.5     | 1660-1663  | Supported to 12/2022
+0.6     | 1664- ~1680  | Supported to 12/2022
+1       | 18.0       | Supported to 01/2024
+2       | 22.0       | Supported to 01/2024
 
 
 ***
 ### NI Kernel (WinBatchX 17.0 and below) Support
 **The NI kernel was the basic fundentials for WinBatchX 10-17. It made the 'GUI' for WinBatchX work and the display on the console.**
 
-*I still use the NI kernel for desktop builds, but the kernel is getting too old.*
-
 Kernel  |Builds     |Status - Supported until..|Term-Release
 --------|-----------|--------------------------|------
 11.0    | 1635-1650 | Supported to 06/2023  | Major: Long-Term
-10.9    | 1630-1634 | Unsupported 07/2022   | Minor
-10.1    | 1611-1630 | Unsupported 11/2021   | Anniversary Update
-10      | 1605-1610 | Unsupported 10/2021   | Minor
+10.9    | 1630-1634 | Unsupported 07/01/2022| Minor
+10.1    | 1611-1630 | Unsupported 11/01/2021| Anniversary Update
+10      | 1605-1610 | Unsupported 10/01/2021| Minor
 9.1     | 1580-1582 | Supported to 01/2023  | Minor
-9       | 1572-1605 | Unsupported 06/2022   | Major: Long-Term
-8       | 1572-1605 | Unsupported 07/2021   | Prerelease for 9
-7       | 1562-1570 | Unsupported 07/2021   | Minor
+9       | 1572-1605 | Unsupported 06/01/2022| Major: Long-Term
+8       | 1572-1605 | Unsupported 07/01/2021| Prerelease for 9
+7       | 1562-1570 | Unsupported 07/01/2021| Minor
 6       | 1530-1560 | Unsupported 07/01/21  | Major
 5       | 0         | Nonexistent           | None
 4.5     | 1500-1530 | Unsupported 06/01/21  | Major: Long-Term
-
-**NI Kernel 12 will not exist as WinBatchX 18.0 will switch to the (known as)Quantum Kernel**
-
 
 
